@@ -1,0 +1,9 @@
+# Local Wi-Fi credentials (see wifi_config_example.py)
+wifi_config.py
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Editor settings
+.vscode/
