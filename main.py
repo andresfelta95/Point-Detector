@@ -61,6 +61,9 @@ import network
 import urequests as requests
 import ujson
 from neopixel import NeoPixel
+# Wi-Fi credentials live in wifi_config.py, which is kept out of git.
+# Copy wifi_config_example.py to wifi_config.py and fill in your network.
+import wifi_config
 
 # Create the Multiplexer object
 mux = Mux(18, 5, 17, 16, 19)
@@ -115,10 +118,10 @@ d1Distances = []
 d2Distances = []
 d3Distances = []
 
-# # Create the variables for the WiFi
+# # Create the variables for the WiFi (values come from wifi_config.py)
 wifi = False
-wifi_ssid = "YOUR_WIFI_NAME"
-wifi_password = "YOUR_WIFI_PASSWORD"
+wifi_ssid = wifi_config.WIFI_SSID
+wifi_password = wifi_config.WIFI_PASSWORD
 
 
 #   Create a timer
